@@ -10,26 +10,26 @@
  */
 class Solution {
     public ListNode partition(ListNode head, int x) {
-       
-        ListNode beforeHead =new ListNode(0);
-        ListNode before =beforeHead;
-        ListNode afterHead =new ListNode(0);
-        ListNode after =afterHead;
+        ListNode left = new ListNode(0);
+        ListNode leftPointer = left;
 
-        while(head != null){
-            if(head.val < x){
-                before.next =head;
-                before =before.next;
+        ListNode right = new ListNode(0);
+        ListNode rightPointer = right;
+
+        ListNode curr = head;
+
+        while (curr != null) {
+            if (curr.val < x) {
+                leftPointer.next = curr;
+                leftPointer = leftPointer.next;
+            } else {
+                rightPointer.next = curr;
+                rightPointer = rightPointer.next;
             }
-           else{
-                after.next =head;
-                after =after.next;
-            }
-            head =head.next;
+            curr = curr.next;
         }
-        
-     after.next = null;
-     before.next =afterHead.next;
-     return beforeHead.next;
+        rightPointer.next =null;
+        leftPointer.next = right.next;
+        return left.next;
     }
 }
