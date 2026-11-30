@@ -10,37 +10,36 @@
  */
 class Solution {
     public ListNode reverseKGroup(ListNode head, int k) {
-        if(head==null ||k==1){
+        if (head == null || k == 1) {
             return head;
         }
 
-        ListNode temp =head;
-        int count =0;
+        int count = 0;
+        ListNode curr = head;
 
-        //check for k-nodes
-        while(count <k){
-            if(temp==null){
+        while (count <k) {
+            if (curr == null) {
                 return head;
             }
-            temp=temp.next;
+            curr = curr.next;
             count++;
         }
 
-        ListNode prevNode =reverseKGroup(temp,count);
+        ListNode prevNode = reverseKGroup(curr, count);
 
         //reverse rest of the LL
+        curr = head;
+        count = 0;
 
-        temp =head;
-        count=0;
-
-        while(count < k){
-
-            ListNode next =temp.next;
-            temp.next =prevNode;
-            prevNode =temp;
-            temp =next;
+        while (count < k) {
+            ListNode next = curr.next;
+            curr.next = prevNode;
+            prevNode = curr;
+            curr = next;
             count++;
+
         }
-        return prevNode;       
+
+        return prevNode;
     }
 }
