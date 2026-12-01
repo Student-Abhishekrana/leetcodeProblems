@@ -160,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/Student-Abhishekrana/leetcodeProblems/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/Student-Abhishekrana/leetcodeProblems/tree/master/0009-palindrome-number) |
 | [0062-unique-paths](https://github.com/Student-Abhishekrana/leetcodeProblems/tree/master/0062-unique-paths) |
+| [0067-add-binary](https://github.com/Student-Abhishekrana/leetcodeProblems/tree/master/0067-add-binary) |
 | [0070-climbing-stairs](https://github.com/Student-Abhishekrana/leetcodeProblems/tree/master/0070-climbing-stairs) |
 | [0096-unique-binary-search-trees](https://github.com/Student-Abhishekrana/leetcodeProblems/tree/master/0096-unique-binary-search-trees) |
 | [0231-power-of-two](https://github.com/Student-Abhishekrana/leetcodeProblems/tree/master/0231-power-of-two) |
@@ -205,6 +206,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/Student-Abhishekrana/leetcodeProblems/tree/master/0067-add-binary) |
 | [0078-subsets](https://github.com/Student-Abhishekrana/leetcodeProblems/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/Student-Abhishekrana/leetcodeProblems/tree/master/0136-single-number) |
 | [0191-number-of-1-bits](https://github.com/Student-Abhishekrana/leetcodeProblems/tree/master/0191-number-of-1-bits) |
@@ -296,6 +298,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/Student-Abhishekrana/leetcodeProblems/tree/master/0054-spiral-matrix) |
+| [0067-add-binary](https://github.com/Student-Abhishekrana/leetcodeProblems/tree/master/0067-add-binary) |
 | [0657-robot-return-to-origin](https://github.com/Student-Abhishekrana/leetcodeProblems/tree/master/0657-robot-return-to-origin) |
 | [0682-baseball-game](https://github.com/Student-Abhishekrana/leetcodeProblems/tree/master/0682-baseball-game) |
 | [0946-validate-stack-sequences](https://github.com/Student-Abhishekrana/leetcodeProblems/tree/master/0946-validate-stack-sequences) |
@@ -437,6 +440,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0030-substring-with-concatenation-of-all-words](https://github.com/Student-Abhishekrana/leetcodeProblems/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0044-wildcard-matching](https://github.com/Student-Abhishekrana/leetcodeProblems/tree/master/0044-wildcard-matching) |
 | [0049-group-anagrams](https://github.com/Student-Abhishekrana/leetcodeProblems/tree/master/0049-group-anagrams) |
+| [0067-add-binary](https://github.com/Student-Abhishekrana/leetcodeProblems/tree/master/0067-add-binary) |
 | [0072-edit-distance](https://github.com/Student-Abhishekrana/leetcodeProblems/tree/master/0072-edit-distance) |
 | [0125-valid-palindrome](https://github.com/Student-Abhishekrana/leetcodeProblems/tree/master/0125-valid-palindrome) |
 | [0127-word-ladder](https://github.com/Student-Abhishekrana/leetcodeProblems/tree/master/0127-word-ladder) |
