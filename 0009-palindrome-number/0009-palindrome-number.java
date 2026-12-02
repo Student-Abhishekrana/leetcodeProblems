@@ -7,8 +7,8 @@ class Solution {
         int reverse =0;
         int copy =x;
         while(copy>0){
-            int rem =copy%10;
-            reverse =(reverse*10)+rem;
+           
+            reverse =(reverse*10)+(copy%10);
             copy/=10;
         }
 
