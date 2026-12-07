@@ -18,10 +18,10 @@ class Solution {
         while (root != null) {
             if (root.left != null) {
                 TreeNode curr = root.left;
-
                 while (curr.right != null) {
                     curr = curr.right;
                 }
+
                 curr.right = root.right;
                 root.right = root.left;
                 root.left = null;
