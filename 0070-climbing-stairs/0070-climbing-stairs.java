@@ -1,12 +1,24 @@
 class Solution {
     public int climbStairs(int n) {
-        int[]ways =new int[n+1];
-        ways[0]=1;
-        ways[1] =1;
+        //recursiion +memoiation
+        int[] ans =new int[n+1];
 
-        for(int i=2; i<n+1; i++){
-            ways[i] =ways[i-1]+ways[i-2];
+        Arrays.fill(ans,-1);
+
+        return countWays(n,ans);
+    }
+
+    private int countWays(int n,int[] ans){
+        if(n==0){
+            return 1;
         }
-        return ways[n];
+        if(n<0){
+            return 0;
+        }
+        if(ans[n] != -1){
+            return ans[n];
+        }
+        ans[n] =countWays(n-1,ans)+countWays(n-2,ans);
+        return ans[n];
     }
 }
