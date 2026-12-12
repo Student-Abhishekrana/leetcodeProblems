@@ -32,11 +32,11 @@ class Solution {
 
         while (!q.isEmpty()) {
             int size = q.size();
-            List<Integer> list = new ArrayList<>();
+            double sum = 0;
             for (int i = 0; i < size; i++) {
                 TreeNode curr = q.poll();
                 if (curr != null) {
-                    list.add(curr.val);
+                    sum += curr.val;
                     if (curr.left != null) {
                         q.offer(curr.left);
                     }
@@ -46,23 +46,9 @@ class Solution {
                 }
             }
 
-            if (list.size() > 0) {
-                double average = avg(list);
-                result.add(average);
-            }
+            result.add(sum / size);
 
         }
     }
 
-    private static double avg(List<Integer> list) {
-
-        double sum = 0;
-
-        for (Integer item : list) {
-            sum += item;
-        }
-
-        return sum / list.size();
-
-    }
 }
