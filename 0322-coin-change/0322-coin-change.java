@@ -1,17 +1,33 @@
 class Solution {
     public int coinChange(int[] coins, int amount) {
         int[] memo =new int[amount+1];
-        Arrays.fill(memo,amount+1);
-        memo[0]= 0;
+        Arrays.fill(memo,-2);
+        return solve(coins,amount,memo);
+    }
 
-        for(int i=1; i<=amount; i++){
-            for(int coin:coins){
-                if(i-coin >=0){
-                    memo[i] =Math.min(memo[i],1+memo[i-coin]);
-                }
+    private static int solve(int[] coins,int amount, int[]memo){
+        if(amount<0){
+            return -1;
+        }
+        if(amount==0){
+            return 0;
+        }
+        int minCount =Integer.MAX_VALUE;
+
+        if(memo[amount] != -2){
+            return memo[amount];
+        }
+
+
+        for(int coin: coins){
+            int res =solve(coins,amount-coin,memo);
+
+            if(res>=0 && res<minCount){
+                minCount =1+res;
             }
         }
-        return memo[amount]==amount+1?-1:memo[amount];
-      
+
+        memo[amount] =minCount==Integer.MAX_VALUE?-1:minCount;
+        return memo[amount];
     }
 }
