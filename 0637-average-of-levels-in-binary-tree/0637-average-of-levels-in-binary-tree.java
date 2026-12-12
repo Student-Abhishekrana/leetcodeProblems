@@ -16,16 +16,9 @@
 class Solution {
     public List<Double> averageOfLevels(TreeNode root) {
         List<Double> result = new ArrayList<>();
-
-        bfs(root, result);
-        return result;
-    }
-
-    private static void bfs(TreeNode root, List<Double> result) {
-        if (root == null) {
-            return;
+        if(root==null){
+            return result;
         }
-
         Queue<TreeNode> q = new LinkedList<>();
 
         q.offer(root);
@@ -49,6 +42,7 @@ class Solution {
             result.add(sum / size);
 
         }
+        return result;
     }
 
 }
