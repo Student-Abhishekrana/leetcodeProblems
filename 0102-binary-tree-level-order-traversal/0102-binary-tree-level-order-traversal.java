@@ -39,13 +39,19 @@ class Solution {
 
                 if (curr != null) {
                     list.add(curr.val);
-                    q.offer(curr.left);
-                    q.offer(curr.right);
+                    if (curr.left != null) {
+
+                        q.offer(curr.left);
+                    }
+                    if (curr.right != null) {
+
+                        q.offer(curr.right);
+                    }
                 }
             }
-            if(list.size()>0){
+            if (list.size() > 0) {
 
-            result.add(list);
+                result.add(list);
             }
         }
 
