@@ -15,43 +15,39 @@
  */
 class Solution {
     public List<List<Integer>> levelOrder(TreeNode root) {
+        List<List<Integer>> result = new ArrayList<>();
+        bfs(root, result);
+        return result;
 
-        List<List<Integer>> res = new ArrayList<>();
-
-        helper(root, res);
-        return res;
     }
 
-    private void helper(TreeNode root, List<List<Integer>> res) {
+    private static void bfs(TreeNode root, List<List<Integer>> result) {
+        if (root == null) {
+            return;
+        }
 
         Queue<TreeNode> q = new LinkedList<>();
 
-        q.add(root);
-        q.add(null);
+        q.offer(root);
 
         while (!q.isEmpty()) {
             int size = q.size();
 
             List<Integer> list = new ArrayList<>();
-
             for (int i = 0; i < size; i++) {
-                TreeNode curr = q.remove();
+                TreeNode curr = q.poll();
+
                 if (curr != null) {
                     list.add(curr.val);
-                    if (curr.left != null) {
-                        q.add(curr.left);
-                    }
-                    if (curr.right != null) {
-                        q.add(curr.right);
-                    }
+                    q.offer(curr.left);
+                    q.offer(curr.right);
                 }
-
             }
-            if (list.size() > 0) {
+            if(list.size()>0){
 
-                res.add(list);
+            result.add(list);
             }
-
         }
+
     }
 }
