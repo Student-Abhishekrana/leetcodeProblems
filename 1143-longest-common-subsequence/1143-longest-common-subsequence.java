@@ -2,30 +2,38 @@ class Solution {
     public int longestCommonSubsequence(String text1, String text2) {
         int n = text1.length();
         int m = text2.length();
-        if (n > m) {
-            return longestCommonSubsequence(text2, text1);
-        }
-
-        int[] dp = new int[m + 1];
-
-        for (int i = 1; i < n + 1; i++) {
-
-        int prev_diag = 0;
-            for (int j = 1; j < m + 1; j++) {
-            int temp = dp[j];
-                if (text1.charAt(i-1) == text2.charAt(j - 1)) {
-                
-                    dp[j] = prev_diag + 1;
-                } else {
-                    int ans1 = dp[j];
-                    int ans2 = dp[j - 1];
-                    dp[j] = Math.max(ans1, ans2);
-                }
-                prev_diag = temp;
+        int memo[][] = new int[n + 1][m + 1];
+        for (int i = 0; i <= n; i++) {
+            for (int j = 0; j <= m; j++) {
+                memo[i][j] = -1;
             }
         }
 
-        return dp[m];
+        return lcs(text1, n, text2, m, memo);
+        
+    }
+
+    private int lcs(String s1, int n, String s2, int m, int[][] memo) {
+    
+
+
+        if (n == 0 || m == 0) {
+            return 0;
+        }
+        if (memo[n][m] != -1) {
+            return memo[n][m];
+        }
+        
+        if (s1.charAt(n - 1) == s2.charAt(m - 1)) {
+            memo[n][m] = 1 + lcs(s1, n - 1, s2, m - 1, memo);
+        } else {
+
+            int ans1 = lcs(s1, n - 1, s2, m, memo);
+            int ans2 = lcs(s1, n, s2, m - 1, memo);
+            memo[n][m] = Math.max(ans1, ans2);
+            
+        }
+        return memo[n][m];
     }
 
 }
