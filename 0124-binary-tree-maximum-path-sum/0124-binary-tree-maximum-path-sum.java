@@ -33,9 +33,9 @@ class Solution {
         int leftSum = Math.max(0,findMaxSum(root.left));
         int rightSum = Math.max(0,findMaxSum(root.right));
 
-        int withroot = leftSum+rightSum+root.val;
+    
 
-        maxSum=Math.max(maxSum,withroot);
+        maxSum=Math.max(maxSum,leftSum+rightSum+root.val);
 
         return root.val +Math.max(leftSum,rightSum);
     }
