@@ -1,54 +1,53 @@
 class Solution {
     public boolean canFinish(int numCourses, int[][] prerequisites) {
-        if(prerequisites.length==0){
-            return true;
-        }
+
         ArrayList<ArrayList<Integer>> adj =new ArrayList<>();
 
-        for(int i=0;i<numCourses; i++){
-            adj.add(new ArrayList<>()); 
+        for(int i=0; i<numCourses;i++){
+            adj.add(new ArrayList<Integer>());
         }
 
-        // we ha ve to calculae the indegree to solve this problems
-        int [] indegree =new int[numCourses];
+        for(int i=0; i<prerequisites.length; i++){
+            int a=prerequisites[i][0];
+            int b=prerequisites[i][1];
 
-        for(int i =0; i<prerequisites.length; i++){
-            int src =prerequisites[i][0];
-            int dest =prerequisites[i][1];
-
-            adj.get(dest).add(src);
-
-            indegree[src]++;
+            adj.get(b).add(a);
         }
 
-        // we have use here queue for bfs traversal
+        int[] indegree =new int[numCourses];
 
-        Queue<Integer> q= new LinkedList<>();
+        for(int i=0;i<numCourses;i++){
+            for(int conn: adj.get(i)){
+                indegree[conn]++;
+            }
+        }
 
-        //iterate through adj array if(indegree[i]==0){q.add(i)}
+        Queue<Integer> q =new LinkedList<>();
 
-
-        for(int i=0; i<indegree.length; i++){
+        for(int i=0; i<numCourses;i++){
             if(indegree[i]==0){
                 q.add(i);
             }
         }
 
-        int count=0;
+        ArrayList<Integer> res =new ArrayList<>();
 
         while(!q.isEmpty()){
-            int curr = q.remove();
-            count++;
+            int curr =q.poll();
+            res.add(curr);
 
-            for(int conn : adj.get(curr)){
-                indegree[conn]--;
-                if(indegree[conn]==0){
-                    q.add(conn);
+            for(int neighbour:adj.get(curr)){
+                indegree[neighbour]--;
+                if(indegree[neighbour]==0){
+                    q.add(neighbour);
                 }
             }
         }
 
-       
-        return count==numCourses;
+        if(res.size()==numCourses){
+            return true;
+        }
+        return false;
+        
     }
 }
