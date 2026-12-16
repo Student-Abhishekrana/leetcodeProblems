@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/Student-Abhishekrana/leetcodeProblems/tree/master/0035-search-insert-position) |
 | [0036-valid-sudoku](https://github.com/Student-Abhishekrana/leetcodeProblems/tree/master/0036-valid-sudoku) |
 | [0041-first-missing-positive](https://github.com/Student-Abhishekrana/leetcodeProblems/tree/master/0041-first-missing-positive) |
+| [0045-jump-game-ii](https://github.com/Student-Abhishekrana/leetcodeProblems/tree/master/0045-jump-game-ii) |
 | [0049-group-anagrams](https://github.com/Student-Abhishekrana/leetcodeProblems/tree/master/0049-group-anagrams) |
 | [0054-spiral-matrix](https://github.com/Student-Abhishekrana/leetcodeProblems/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/Student-Abhishekrana/leetcodeProblems/tree/master/0055-jump-game) |
@@ -264,6 +265,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0022-generate-parentheses](https://github.com/Student-Abhishekrana/leetcodeProblems/tree/master/0022-generate-parentheses) |
 | [0044-wildcard-matching](https://github.com/Student-Abhishekrana/leetcodeProblems/tree/master/0044-wildcard-matching) |
+| [0045-jump-game-ii](https://github.com/Student-Abhishekrana/leetcodeProblems/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/Student-Abhishekrana/leetcodeProblems/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/Student-Abhishekrana/leetcodeProblems/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/Student-Abhishekrana/leetcodeProblems/tree/master/0063-unique-paths-ii) |
@@ -527,6 +529,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/Student-Abhishekrana/leetcodeProblems/tree/master/0011-container-with-most-water) |
 | [0044-wildcard-matching](https://github.com/Student-Abhishekrana/leetcodeProblems/tree/master/0044-wildcard-matching) |
+| [0045-jump-game-ii](https://github.com/Student-Abhishekrana/leetcodeProblems/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/Student-Abhishekrana/leetcodeProblems/tree/master/0055-jump-game) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Student-Abhishekrana/leetcodeProblems/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0324-wiggle-sort-ii](https://github.com/Student-Abhishekrana/leetcodeProblems/tree/master/0324-wiggle-sort-ii) |
