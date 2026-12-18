@@ -7,12 +7,12 @@ class Solution {
             if(i>0 && nums[i]==nums[i-1]){
                 continue;
             }
-            int z =-nums[i];
+          
             int left =i+1;
             int right =n-1;
             while(left<right){
-                int sum =nums[left]+nums[right];
-                if(sum==z){
+                int sum =nums[left]+nums[right]+nums[i];
+                if(sum==0){
                    
                     res.add(Arrays.asList(nums[left],nums[right],nums[i]));
 
@@ -25,7 +25,7 @@ class Solution {
                     left++;
                     right--;
                     
-                }else if(sum > z){
+                }else if(sum > 0){
                     right--;
                 }else {
                     left++;
