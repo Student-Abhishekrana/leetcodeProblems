@@ -1,8 +1,8 @@
 class Solution {
     public List<List<Integer>> threeSum(int[] nums) {
+        Arrays.sort(nums);
         int n=nums.length;
         List<List<Integer>> res =new ArrayList<>();
-        Arrays.sort(nums);
         for(int i=0;i<n-2;i++){
             if(i>0 && nums[i]==nums[i-1]){
                 continue;
