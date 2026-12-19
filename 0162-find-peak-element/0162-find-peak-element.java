@@ -1,14 +1,19 @@
 class Solution {
     public int findPeakElement(int[] nums) {
-        int peak = Integer.MIN_VALUE;
-        int peakIndex = 0;
-        for (int i = 0; i < nums.length; i++) {
-            if (peak < nums[i]) {
-                peak = nums[i];
-                peakIndex = i;
+        int left = 0;
+        int right = nums.length - 1;
+
+        while (left <= right) {
+            if (nums[left] > nums[right]) {
+                right--;
+            } else if (nums[left] < nums[right]) {
+                left++;
+            }
+            else if(nums[left]==nums[right]){
+                left++;
             }
         }
-        return peakIndex;
+        return left-1;
 
     }
 }
