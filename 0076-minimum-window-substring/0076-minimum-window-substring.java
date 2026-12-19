@@ -1,50 +1,45 @@
 class Solution {
     public String minWindow(String s, String t) {
-        if (t.length() > s.length()) {
+        if (s.length() < t.length()) {
             return "";
         }
 
-        HashMap<Character, Integer> map = new HashMap<>();
-        for (int i = 0; i < t.length(); i++) {
-            char ch = t.charAt(i);
-            map.put(ch, map.getOrDefault(ch, 0) + 1);
+        int[] freq = new int[128];
+        for (char c : t.toCharArray()) {
+            freq[c]++;
         }
 
-        int count = t.length();
         int left = 0;
-        String res = "";
         int minLength = Integer.MAX_VALUE;
+        int count = t.length();
+        int start = 0;
 
         for (int right = 0; right < s.length(); right++) {
-            char ch = s.charAt(right);
-            if (map.containsKey(ch)) {
+            int ch = s.charAt(right);
 
-                if (map.get(ch) > 0) {
-                    count--;
-                }
-                map.put(ch, map.getOrDefault(ch, 0) - 1);
+            if (freq[ch] > 0) {
+                count--;
             }
+            freq[ch]--;
 
             while (count == 0) {
-
                 if (minLength > right - left + 1) {
-                    minLength =right-left+1;
-                    res = s.substring(left, right+1);
+                    minLength = right - left + 1;
+                    start = left;
                 }
 
                 char leftchar = s.charAt(left);
-                if(map.containsKey(leftchar)){
-                    map.put(leftchar,map.getOrDefault(leftchar,0)+1);
-                    if(map.get(leftchar)>0){
-                        count++;
-                    }
+                freq[leftchar]++;
+
+                if (freq[leftchar] > 0) {
+                    count++;
                 }
-
                 left++;
-
             }
         }
-        return res;
-
+        if (minLength == Integer.MAX_VALUE) {
+            return "";
+        }
+        return s.substring(start, start + minLength);
     }
 }
