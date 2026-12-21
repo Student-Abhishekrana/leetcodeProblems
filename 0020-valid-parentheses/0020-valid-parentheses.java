@@ -17,7 +17,7 @@ class Solution {
                     stack.pop();
 
                 }else{
-                    stack.push(ch);
+                    return false;
                 }
             }
         }
