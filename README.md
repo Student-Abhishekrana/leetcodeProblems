@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/Student-Abhishekrana/leetcodeProblems/tree/master/0035-search-insert-position) |
 | [0036-valid-sudoku](https://github.com/Student-Abhishekrana/leetcodeProblems/tree/master/0036-valid-sudoku) |
 | [0041-first-missing-positive](https://github.com/Student-Abhishekrana/leetcodeProblems/tree/master/0041-first-missing-positive) |
+| [0042-trapping-rain-water](https://github.com/Student-Abhishekrana/leetcodeProblems/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/Student-Abhishekrana/leetcodeProblems/tree/master/0045-jump-game-ii) |
 | [0049-group-anagrams](https://github.com/Student-Abhishekrana/leetcodeProblems/tree/master/0049-group-anagrams) |
 | [0054-spiral-matrix](https://github.com/Student-Abhishekrana/leetcodeProblems/tree/master/0054-spiral-matrix) |
@@ -259,6 +260,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Student-Abhishekrana/leetcodeProblems/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Student-Abhishekrana/leetcodeProblems/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/Student-Abhishekrana/leetcodeProblems/tree/master/0031-next-permutation) |
+| [0042-trapping-rain-water](https://github.com/Student-Abhishekrana/leetcodeProblems/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/Student-Abhishekrana/leetcodeProblems/tree/master/0061-rotate-list) |
 | [0075-sort-colors](https://github.com/Student-Abhishekrana/leetcodeProblems/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Student-Abhishekrana/leetcodeProblems/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
@@ -284,6 +286,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/Student-Abhishekrana/leetcodeProblems/tree/master/0022-generate-parentheses) |
+| [0042-trapping-rain-water](https://github.com/Student-Abhishekrana/leetcodeProblems/tree/master/0042-trapping-rain-water) |
 | [0044-wildcard-matching](https://github.com/Student-Abhishekrana/leetcodeProblems/tree/master/0044-wildcard-matching) |
 | [0045-jump-game-ii](https://github.com/Student-Abhishekrana/leetcodeProblems/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/Student-Abhishekrana/leetcodeProblems/tree/master/0055-jump-game) |
@@ -701,6 +704,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Student-Abhishekrana/leetcodeProblems/tree/master/0020-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/Student-Abhishekrana/leetcodeProblems/tree/master/0042-trapping-rain-water) |
 | [0094-binary-tree-inorder-traversal](https://github.com/Student-Abhishekrana/leetcodeProblems/tree/master/0094-binary-tree-inorder-traversal) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/Student-Abhishekrana/leetcodeProblems/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Student-Abhishekrana/leetcodeProblems/tree/master/0144-binary-tree-preorder-traversal) |
@@ -713,6 +717,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/Student-Abhishekrana/leetcodeProblems/tree/master/0042-trapping-rain-water) |
 | [2104-sum-of-subarray-ranges](https://github.com/Student-Abhishekrana/leetcodeProblems/tree/master/2104-sum-of-subarray-ranges) |
 ## Quickselect
 |  |
