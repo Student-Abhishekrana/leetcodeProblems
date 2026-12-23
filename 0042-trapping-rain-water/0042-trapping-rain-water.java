@@ -22,8 +22,12 @@ class Solution {
         int trapping_rain_water = 0;
 
         for (int i = 0; i < n; i++) {
-            int min = Math.min(leftmax[i], rightmax[i]);
-            trapping_rain_water += Math.abs(min - height[i]);
+            
+            if (leftmax[i] < rightmax[i]) {
+                trapping_rain_water += leftmax[i] - height[i];
+            } else {
+                trapping_rain_water += rightmax[i] - height[i];
+            }
         }
         return trapping_rain_water;
     }
