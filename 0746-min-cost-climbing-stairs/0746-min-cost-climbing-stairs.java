@@ -8,14 +8,9 @@ class Solution {
         dp[1] = 0;
 
         for (int i = 2; i < n + 1; i++) {
-            
 
-                int ans1 = dp[i - 1]+cost[i-1];
-                int ans2 = dp[i - 2]+cost[i-2];
+            dp[i] = Math.min(dp[i - 1] + cost[i - 1], dp[i - 2] + cost[i - 2]);
 
-                dp[i] = Math.min(ans1, ans2);
-
-           
         }
         return dp[n];
     }
