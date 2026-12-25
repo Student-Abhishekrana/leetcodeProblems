@@ -1,26 +1,28 @@
 class Solution {
     public int rob(int[] nums) {
-        /// using memoization
-        int n = nums.length - 1;
-        int ans[] = new int[n + 1];
+        int n = nums.length;
 
-        Arrays.fill(ans, -1);
-        ans[n] = recursion(nums, ans, n);
-        return ans[n];
-    }
-
-    private int recursion(int[] nums, int[] ans, int n) {
+        int[] dp = new int[n];
         if (n == 0) {
-            return nums[0];
-        }
-        if (n < 0) {
             return 0;
         }
-
-        if (ans[n] != -1) {
-            return ans[n];
+        if (n == 1) {
+            return nums[0];
         }
-        ans[n] = Math.max(recursion(nums, ans, n - 1), nums[n] + recursion(nums, ans, n - 2));
-        return ans[n];
+
+        dp[0] = nums[0];
+        dp[1] = Math.max(nums[1], nums[0]);
+
+        for (int i = 2; i < n; i++) {
+
+            if (dp[i - 2] + nums[i] > dp[i - 1]) {
+                dp[i] = dp[i - 2] + nums[i];
+
+            } else {
+                dp[i] = dp[i - 1];
+            }
+        }
+
+        return dp[n - 1];
     }
 }
