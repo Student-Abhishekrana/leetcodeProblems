@@ -1,6 +1,6 @@
 class Solution {
     public int lastStoneWeightII(int[] stones) {
-        int n = stones.length;
+
 
         int sum = 0;
         for (int num : stones) {
