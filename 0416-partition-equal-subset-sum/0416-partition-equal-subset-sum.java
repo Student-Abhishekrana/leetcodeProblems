@@ -1,29 +1,26 @@
 class Solution {
     public boolean canPartition(int[] nums) {
-        if (nums.length <= 0) {
-            return false;
-        }
-        int totalSum = 0;
+        int total = 0;
         for (int num : nums) {
-            totalSum += num;
+            total += num;
         }
-        if (totalSum % 2 == 1) {
+        if (Math.abs(total) % 2 != 0) {
             return false;
         }
-        int target =totalSum/2;
 
-        boolean[] dp =new boolean[target+1];
-        dp[0] =true;
+        int subsetsum = total / 2;
 
-        for(int num :nums){
-            for(int curr =target; curr >=num; curr--){
-                dp[curr] =dp[curr] || dp[curr-num];
+        boolean[] dp = new boolean[subsetsum + 1];
+
+        dp[0] = true;
+
+        for (int num : nums) {
+            for (int j = subsetsum; j >= num; j--) {
+                dp[j] = dp[j] || dp[j - num];
             }
+        }
 
-        } 
-        return dp[target];
+        return dp[subsetsum];
 
-
-    
     }
 }
