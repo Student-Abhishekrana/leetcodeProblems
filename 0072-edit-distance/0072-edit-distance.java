@@ -6,27 +6,30 @@ class Solution {
 
         int[][] max = new int[n + 1][m + 1];
 
-        for (int i = 0; i < n + 1; i++) {
-            for (int j = 0; j < m + 1; j++) {
-                if (j == 0) {
-                    max[i][j] = i;
-                }
-                if (i == 0) {
-                    max[i][j] = j;
-                }
-            }
+        for (int word1_iterator = 0; word1_iterator < n + 1; word1_iterator++) {
+
+            max[word1_iterator][0] = word1_iterator;
         }
-        for (int i = 1; i < n + 1; i++) {
-            for (int j = 1; j < m + 1; j++) {
-                if (word1.charAt(i - 1) == word2.charAt(j - 1)) {
-                    max[i][j] = max[i - 1][j - 1];
+
+        for (int word2_iterator = 0; word2_iterator < m + 1; word2_iterator++) {
+
+            max[0][word2_iterator] = word2_iterator;
+
+        }
+
+        for (int word1_iterator = 1; word1_iterator < n + 1; word1_iterator++) {
+            for (int word2_iterator = 1; word2_iterator < m + 1; word2_iterator++) {
+
+                if (word1.charAt(word1_iterator - 1) == word2.charAt(word2_iterator - 1)) {
+                    max[word1_iterator][word2_iterator] = max[word1_iterator - 1][word2_iterator - 1];
                 } else {
 
-                    int insert = max[i][j - 1] + 1;
-                    int delete = max[i - 1][j] + 1;
-                    int replace = max[i - 1][j - 1] + 1;
+                    int insert = max[word1_iterator][word2_iterator - 1] + 1;
+                    int delete = max[word1_iterator - 1][word2_iterator] + 1;
+                    int replace = max[word1_iterator - 1][word2_iterator - 1] + 1;
 
-                    max[i][j] = Math.min(insert, Math.min(delete, replace));
+                    max[word1_iterator][word2_iterator] = Math.min(insert,
+                            Math.min(delete, replace));
                 }
 
             }
