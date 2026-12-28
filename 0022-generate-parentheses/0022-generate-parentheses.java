@@ -1,30 +1,30 @@
 class Solution {
-
     public List<String> generateParenthesis(int n) {
-        if (n-- == 1) {
-            return List.of("()");
-        }
-        List<String> res = new ArrayList<>();
+        List<String> result = new ArrayList<>();
 
-        generate(n, n, "(", res);
+        char[] str = new char[2 * n];
 
-        return res;
+        generate(result, n, 0, 0, 0, str);
+
+        return result;
     }
 
-    private void generate(int opening_tags, int closing_tags, String str, List<String> res) {
-        if (opening_tags == 0 && closing_tags == 0) {
-            res.add(str + ")");
+    private void generate(List<String> result, int n, int index, int opening_tags, int closing_tags, char[] str) {
+
+        if (index == 2 * n) {
+            result.add(new String(str));
             return;
         }
 
-        //for opening tags;
-        if (opening_tags > 0) {
-            generate(opening_tags - 1, closing_tags, str + "(", res);
+        if (opening_tags < n) {
+            str[index] = '(';
+            generate(result, n, index + 1, opening_tags + 1, closing_tags, str);
         }
 
-        //for cosing tags
-        if (closing_tags >= 0 && closing_tags >= opening_tags) {
-            generate(opening_tags, closing_tags - 1, str + ")", res);
+        if (closing_tags < n && closing_tags < opening_tags) {
+            str[index] = ')';
+            generate(result, n, index + 1, opening_tags, closing_tags + 1, str);
+
         }
 
     }
