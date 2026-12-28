@@ -1,25 +1,31 @@
 class Solution {
-    public List<String> generateParenthesis(int n) {
-        List<String> ans = new ArrayList<>();
-        int openCount = 0;
-        int closeCount = 0;
-        String str = "";
-        helper(ans, n, openCount, closeCount, str);
+    List<String> res = new ArrayList<>();
 
-        return ans;
+    public List<String> generateParenthesis(int n) {
+        if (n-- == 1) {
+            return List.of("()");
+        }
+
+        generate(n, n, "(");
+
+        return res;
     }
 
-    private void helper(List<String> ans, int n, int openCount, int closeCount, String str) {
-        if (openCount == n && closeCount == n) {
-            ans.add(str);
-        } else {
-            //subproblem
-            if (openCount >closeCount) {
-
-                helper(ans, n, openCount, closeCount + 1, str + ")");
-            } if(openCount<n) {
-                helper(ans, n, openCount + 1, closeCount, str + "(");
-            }
+    private void generate(int opening_tags, int closing_tags, String str) {
+        if (opening_tags == 0 && closing_tags == 0) {
+            res.add(str + ")");
+            return;
         }
+
+        //for opening tags;
+        if (opening_tags > 0) {
+            generate(opening_tags - 1, closing_tags, str + "(");
+        }
+
+        //for cosing tags
+        if (closing_tags >= 0 && closing_tags >= opening_tags) {
+            generate(opening_tags, closing_tags - 1, str + ")");
+        }
+
     }
 }
